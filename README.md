@@ -1,4 +1,4 @@
-# Wixel by Wix
+# Wixel
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -68,9 +68,9 @@ Wixel is the AI-powered design platform from Wix.com, a design studio and design
 
 **Areas:** Company · Wix · Design · Artificial Intelligence · Image Generation · Video · Model Context Protocol · Creative Tools
 
-## Wixel by Wix on APIs.io
+## Wixel on APIs.io
 
-Everything profiled for Wixel by Wix is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/wix-com/](https://apis.io/providers/wix-com/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Wixel is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/wix-com/](https://apis.io/providers/wix-com/)** — or go straight to one of the APIs or properties below.
 
 ### APIs (1)
 
@@ -84,26 +84,26 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Wixel by Wix Authentication](https://apis.io/security/wix-com/wix-com-authentication/)
-- [Wixel by Wix Domain Security](https://apis.io/security/wix-com/wix-com-domain-security/)
+- [Wixel Authentication](https://apis.io/security/wix-com/wix-com-authentication/)
+- [Wixel Domain Security](https://apis.io/security/wix-com/wix-com-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Wixel by Wix Scopes](https://apis.io/scopes/wix-com/wix-com-scopes/)
+- [Wixel Scopes](https://apis.io/scopes/wix-com/wix-com-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Wixel by Wix Plans Pricing](https://apis.io/plans/wix-com/wix-com-plans-pricing/)
+- [Wixel Plans Pricing](https://apis.io/plans/wix-com/wix-com-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Wixel by Wix Rate Limits](https://apis.io/rate-limits/wix-com/wix-com-rate-limits/)
+- [Wixel Rate Limits](https://apis.io/rate-limits/wix-com/wix-com-rate-limits/)
 
 ## Where to find this API
 
@@ -118,18 +118,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 34.6** — thin · rubric 0.45.0 · scored 2026-12-30
+**Kin Score 35.7** — thin · rubric 0.45.0 · scored 2026-12-30
 
 | Facet | Score |
 |---|---|
 | Discoverability | 65.0 |
 | Contract quality | 0.0 |
-| Contract governance | 16.4 |
-| Operational transparency | 44.8 |
+| Contract governance | 18.2 |
+| Operational transparency | 47.6 |
 | Developer ergonomics | 34.9 |
-| Access clarity | 59.1 |
+| Access clarity | 61.7 |
 
-**Agent readiness 9.3** — agent-aware
+**Agent readiness 9.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -177,7 +177,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Wixel by Wix: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Wixel: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
